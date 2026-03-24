@@ -121,12 +121,6 @@ scripts, or add-ins were used.
 
 ---
 
-## Related Projects
-
-- [Data Analyst Skills & Salary Analysis (SQL)](link-to-repo)
-
----
-
 ## Author
 
 **Pemphero Kenani**
